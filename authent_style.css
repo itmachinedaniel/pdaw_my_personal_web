@@ -1,0 +1,501 @@
+p {
+    margin: 0;
+}
+
+p.gowhite {
+    color: white;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    margin: 0;
+}
+
+body {
+    background-color: rgb(24, 17, 17);
+    padding: 0;
+    margin: 0;
+    font-family: "Lilita One", sans-serif;
+    overflow: hidden;
+}
+
+input {
+    font-family: "Lilita One", sans-serif;
+    padding-left: 10px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    color: whitesmoke;
+    border: 3.5px solid rgb(90, 90, 90);
+    width: 400px;
+    height: 40px;
+    background-color: #2C2B2B;
+}
+
+button {
+    font-family: "Lilita One", sans-serif;
+    cursor: pointer;
+}
+
+
+
+header {
+    width: 100%;
+    height: 40px;
+    background: linear-gradient(to right, rgb(178,0,0) 18%,rgb(80,6,6) 81%);
+    top: 0;
+    position: sticky;
+    margin: 0;
+    padding: 0;
+    z-index: 99;
+}
+
+@media screen and (min-width: 800px) {
+    header div#hdr1 {
+        justify-content: space-around;
+    }
+
+    div#hdr11 {
+        width: auto;
+    }
+
+    div#logointrod {
+        width: 220px;
+    }
+
+    div#hdr12 {
+        width: 350px;
+        justify-content: flex-end;
+        gap: 30px;
+    }
+
+    div#menu_toggle_show {
+        left: -320px;
+        top: 40px;
+        transition: left 0.5s ease-out;
+        width: 300px;
+        opacity: 0.9;
+    }
+
+    input.menu-toggle-1:checked ~ div#menu_toggle_show {
+        transition: left 0.5s ease-in-out;
+        left: 0;
+    }
+
+    div#menu_toggle_s_othersettings {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    header div#hdr1 {
+        justify-content: space-between;
+    }
+
+    div#hdr11 {
+        width: auto;
+    }
+
+    div#logointrod {
+        width: 220px;
+    }
+
+    div#hdr12 {
+        margin-right: 5px;
+        width: 350px;
+        justify-content: flex-end;
+        gap: 25px;
+    }
+
+    div#menu_toggle_show {
+        left: -320px;
+        top: 40px;
+        transition: left 0.5s ease-out;
+        width: 300px;
+        opacity: 0.9;
+    }
+
+    input.menu-toggle-1:checked ~ div#menu_toggle_show {
+        transition: left 0.5s ease-in-out;
+        left: 0;
+    }
+
+    div#menu_toggle_s_othersettings {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    div#hdr11 {
+        width: 55%;
+        justify-content: space-between;
+    }
+
+    div#logointrod {
+        width: 120px;
+    }
+
+    p#fazeup {
+        display: none;
+    }
+
+    div#hdr12 {
+        width: 90px;
+        justify-content: flex-end;
+    }
+
+    div#header_srch {
+        display: none;
+    }
+
+    div#hdr123 {
+        display: none;
+    }
+
+    div#hdr124 {
+        display: none;
+    }
+
+
+    div#menu_toggle_show {
+        width: 100%;
+        left: -700px;
+        opacity: 1;
+    }
+
+    div#menu_toggle_s_pages {
+        align-items: center;
+    }
+
+    div#menu_toggle_s_othersettings {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        gap: 50px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+
+
+}
+
+header div#hdr1 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+
+    flex-direction: row;
+    margin: 0 auto;
+}
+
+header div#hdr1 div#hdr11 {
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+div#logointrod {
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+
+    height: 100%;
+    gap: 20px;
+}
+
+div#logointrod a#fazefanlabs {
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    color: black;
+}
+
+div#logointrod p#fazeup {
+    color: red;
+    font-family: "Momo Signature", sans-serif;
+    text-shadow: 5px 2px 5px black;
+    font-size: 14px;
+}
+
+div#pagedisplay p {
+    color: white;
+    font-size: 20px;
+}
+
+header div#hdr1 div#hdr12 {
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+}
+
+div#hdr121 input.menu-toggle-1 {
+    display: none;
+}
+
+input.menu-toggle-1:checked ~ div#menu_toggle_show {
+    transition: left 0.5s ease-in-out;
+    left: 0;
+}
+
+
+
+label.burger-menu {
+    height: 25px;
+    width: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    cursor: pointer;
+
+}
+
+label.burger-menu span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 5px;
+
+}
+
+input#headersearch {
+    border: 2px solid #323131;
+    border-radius: 5px;
+    background-color: #505050;
+    width: 150px;
+    height: 25px;
+    padding: 2px;
+    font-family: "Lilita One", sans-serif;
+    color: white;
+    
+}
+
+div#hdr123 p {
+    color: white;
+}
+
+div#hdr124 {
+    width: 25px;
+    height: 25px;
+}
+
+div#hdr124 a {
+    color: white;
+    text-decoration: none;
+}
+
+
+div#menu_toggle_show {
+    box-sizing: border-box;
+    background-color: rgb(59, 0, 0);
+    top: 40px;
+    border-radius: 5px;
+
+    height: 100%;
+    position: fixed;
+
+    overflow: hidden;
+    color: white;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+div#menu_toggle_s_pages {
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+}
+
+div#menu_toggle_s_pages h2 {
+    font-weight: 500;
+    font-size: 28px;
+    text-align: center;
+}
+
+div#menu_toggle_s_pages a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+
+}
+
+hr#hr_menu_toggle {
+    color: white;
+    width: 100%;
+
+}
+
+div#menu_toggle_s_acc {
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+div#menu_toggle_s_acc a {
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;;
+}
+
+div#menu_toggle_s_othersettings {
+    width: 100%;
+    height: 5%;
+}
+
+div#menu_toggle_s_othersettings a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+section#authentification_page {
+    margin: 0 auto;
+    box-sizing: border-box;
+    width: 650px;
+    height: 1000px;
+    color: white;
+}
+
+div#fullcontrol_register {
+    width: 100%;
+    height: 100%;
+}
+
+div#register_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 40px;
+    height: 140px;
+    padding-bottom: 10px;
+}
+
+div#register_text p {
+    font-size: 20px;
+}
+
+div#register_container {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(to bottom, rgb(56, 9, 9) 0%,rgb(76,0,0) 100%);
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 5px;
+}
+
+div#regist_for_account {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+div#register_pos_main {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+div#regist_pos {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+p.withinput_pos {
+    padding-left: 20px;
+}
+
+div#input_to_it {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+}
+
+div.couleur {
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 8px;
+    border: 2px solid rgb(54, 11, 11);
+}
+
+div#next_section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+div#next_section button {
+    width: 180px;
+    height: 35px;
+    font-size: 20px;
+    border: 3px solid #303030;
+    background-color: #3b3b3b;
+    color: white;
+    border-radius: 8px;
+}
+
+div#next_section p {
+    font-size: 12px;
+    text-align: left;
+    padding-right: 180px;
+}
+
+div#register_inform {
+    display: flex;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 20px;
+}
+
+div#register_inform p {
+    text-align: center;
+    font-size: 12px;
+}
+
+p.error_message {
+    font-size: 12px;
+    padding-left: 20px;
+}
+
+p#username_error_mes {
+    display: none;
+    color: rgb(255, 159, 159);
+}
+
+p#password_error_mes {
+    display: none;
+    color: rgb(255, 159, 159);
+}
+
+p#email_error_mes {
+    color: rgb(255, 159, 159);
+    padding-right: 150px;
+}

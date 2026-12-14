@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>auth page</title>
+    <link rel="stylesheet" href="authent_style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Momo+Signature&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+</head>
+
+<body>
+    <header>
+        <div id="hdr1">
+            <div id="hdr11">
+                <div id="logointrod">
+                    <a id="fazefanlabs" href="index.html">fazefanlabs</a>
+                    <p id="fazeup">#fazeup</p>
+                </div>
+                <div id="pagedisplay">
+                    <p>Authentification</p>
+                </div>
+            </div>
+            <div id="hdr12">
+
+                <div id="header_srch">
+                    <input id="headersearch" type="search" placeholder="Search...">
+                </div>
+                <div id="hdr124">
+                    <a href="#" class="material-icons">settings</a>
+                </div>
+                <div id="hdr121">
+                    <input type="checkbox" id="menu-toggle-1" class="menu-toggle-1">
+                    <label for="menu-toggle-1" class="burger-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </label>
+                    <div id="menu_toggle_show">
+                        <div id="menu_toggle_s_pages">
+                            <h2>Menu</h2>
+                            <br>
+                            <a href="#">Home (check the latest news)</a>
+                            <a href="#">Forums</a>
+                            <a href="#">Team's blog posts</a>
+                            <a href="#">Clips of in-game highlights</a>
+                            <hr id="hr_menu_toggle">
+                            <a href="abouttheteam.html">About the team</a>
+                            <a href="#">Rosters</a>
+                            <a href="#">Trophies and achievements</a>
+                            <a href="#">Past activity</a>
+                            <a href="#">Past events</a>
+                            <hr id="hr_menu_toggle">
+                            <a href="#footer">Other pages</a>
+                        </div>
+                        <div id="menu_toggle_s_othersettings">
+                            <a href="#" class="material-icons">settings</a>
+                            <input id="headersearch" type="search" placeholder="Search...">
+                        </div>
+                        <hr id="hr_menu_toggle">
+                        <div id="menu_toggle_s_acc">
+                            <a>Log in to your account to customize your profile and talk with other users</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="authentification_page">
+        <div id="fullcontrol_register">
+            <div id="register_text">
+                <p>Register</p>
+                <p>Hey FaZe fan, are you ready to take part in the community? Here you go! :D</p>
+            </div>
+            <div id="register_container">
+                <div id="regist_for_account">
+                    <div id="register_pos_main">
+                        <div id="regist_pos">
+                            <p class="withinput_pos">Username</p>
+                            <div id="input_to_it">
+                                <input id="username" type="text" placeholder="Add your unique username (ex: faze_012)">
+                                <div class="couleur" id="username_colour_accept"></div>
+                            </div>
+                        </div>
+                        <p class="error_message" id="username_error_mes">Try to create a longer username</p>
+                    </div>
+                    <div id="register_pos_main">
+                        <div id="regist_pos">
+                            <p class="withinput_pos">Password</p>
+                            <div id="input_to_it">
+                                <input id="password" type="password" placeholder="Add a strong, yet knowing password">
+                                <div class="couleur" id="password_colour_accept"></div>
+                            </div>
+                        </div>
+                        <p class="error_message" id="password_error_mes">Try to create a longer password</p>
+                    </div>
+                    <div id="register_pos_main">
+                        <div id="regist_pos">
+                            <p class="withinput_pos">E-mail</p>
+                            <div id="input_to_it">
+                                <input id="email" type="text" placeholder="Add your e-mail, self explainatory">
+                                <div class="couleur" id="e-mail_colour_accept"></div>
+                            </div>
+                        </div>
+                        <p class="error_message" id="email_error_mes"></p>
+                    </div>
+                </div>
+                <div id="next_section">
+                    <button disabled id="next_button" onclick="">Next >>></button>
+                    <p>On the next page, you can customize your profile
+                        and finish creating your account.</p>
+                </div>
+            </div>
+            <div id="register_inform">
+                <p>With the registered account, you can customize your profile, create your own
+                    forum thread, upvote comments and forum threads, and show your fans/visitors
+                    your favourite clips of highlights</p>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="auth_design.js"></script>    
+</body>
+</html>
