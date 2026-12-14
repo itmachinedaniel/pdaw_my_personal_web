@@ -178,12 +178,6 @@ header {
     }
 }
 
-@media screen and (max-width: 600px) {
-
-
-
-}
-
 header div#hdr1 {
     width: 100%;
     height: 100%;
@@ -371,9 +365,64 @@ div#menu_toggle_s_othersettings a {
 section#authentification_page {
     margin: 0 auto;
     box-sizing: border-box;
-    width: 650px;
+    
     height: 1000px;
     color: white;
+}
+
+@media screen and (min-width: 660px ) {
+    section#authentification_page {
+        width: 650px;
+    }
+
+    div#register_text {
+        height: 140px;
+    }
+
+    div#next_section p {
+        padding-right: 180px;
+    }
+
+    div#register_inform {
+        padding-left: 100px;
+        padding-right: 100px;
+        padding-top: 20px;
+    }
+}
+
+@media screen and (max-width: 660px ) {
+    section#authentification_page {
+       width: 100%; 
+    }
+
+    div#register_text {
+        height: 140px;
+    }
+
+    div#next_section p {
+        padding-right: 0;
+    }
+
+    div#register_inform {
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 10px;
+    }
+
+    div#register_text {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    div#register_text {
+        height: 160px;   
+    }
+
+    div.couleur {
+        display: none;
+    }
 }
 
 div#fullcontrol_register {
@@ -387,12 +436,12 @@ div#register_text {
     align-items: center;
     justify-content: flex-end;
     gap: 40px;
-    height: 140px;
     padding-bottom: 10px;
 }
 
 div#register_text p {
     font-size: 20px;
+    text-align: center;
 }
 
 div#register_container {
@@ -465,14 +514,10 @@ div#next_section button {
 div#next_section p {
     font-size: 12px;
     text-align: left;
-    padding-right: 180px;
 }
 
 div#register_inform {
     display: flex;
-    padding-left: 100px;
-    padding-right: 100px;
-    padding-top: 20px;
 }
 
 div#register_inform p {
